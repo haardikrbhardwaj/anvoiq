@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+**/screenshots/
+**/.openai/
+anvoiq-hostinger.zip
+anvoiq-sites.tar.gz
