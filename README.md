@@ -21,6 +21,19 @@ Open http://localhost:5173. No dependency installation or build is needed. Refre
 
 ## Publish
 
+### Vercel
+
+From the repository root, run:
+
+```sh
+vercel login
+vercel --prod
+```
+
+The included `vercel.json` serves `coming-soon/dist` without installation or a build step. When importing this GitHub repository in Vercel, leave the project root at the repository root; the output directory is already configured.
+
+### Hostinger
+
 Upload the contents of `coming-soon/dist/` into the `public_html` folder for anvoiq.com on Hostinger. Place `index.html` directly inside `public_html`.
 
 To create the upload ZIP locally:
